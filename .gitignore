@@ -1,0 +1,6 @@
+# Ignore release text lists and backup directories, but keep requirements visible
+pitchfork_releases*.txt
+/backups/
+.venv/
+!requirements.txt
+!requirements*.txt
